@@ -1,0 +1,978 @@
+{
+  "identical": [
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/access/extensions/AccessControlDefaultAdminRulesUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/proxy/utils/UUPSUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC4626Upgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/access/extensions/IAccessControlDefaultAdminRules.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/access/IAccessControl.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/draft-IERC1822.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/draft-IERC6093.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC1363.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC165.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC1967.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC20.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC4626.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC5267.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/interfaces/IERC5313.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/proxy/beacon/IBeacon.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/Address.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/cryptography/ECDSA.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/Errors.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/math/Math.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/math/SafeCast.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/math/SignedMath.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/Panic.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/StorageSlot.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "@openzeppelin/contracts/utils/Strings.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/access/extensions/AccessControlDefaultAdminRulesUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/proxy/utils/UUPSUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20BurnableUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/access/extensions/IAccessControlDefaultAdminRules.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/access/IAccessControl.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/interfaces/draft-IERC1822.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/interfaces/draft-IERC6093.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/interfaces/IERC1967.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/interfaces/IERC5267.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/interfaces/IERC5313.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/proxy/beacon/IBeacon.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Permit.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/Address.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/cryptography/ECDSA.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/Errors.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/math/Math.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/math/SafeCast.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/math/SignedMath.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/Panic.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/StorageSlot.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "@openzeppelin/contracts/utils/Strings.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/access/AccessControl.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/access/extensions/AccessControlDefaultAdminRules.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/access/extensions/IAccessControlDefaultAdminRules.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/access/IAccessControl.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/interfaces/IERC1271.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/interfaces/IERC1363.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/interfaces/IERC165.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/interfaces/IERC20.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/interfaces/IERC5313.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Arrays.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Comparators.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Context.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/cryptography/ECDSA.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/introspection/ERC165.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/math/Math.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/math/SafeCast.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/math/SignedMath.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Panic.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Pausable.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/ReentrancyGuard.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/SlotDerivation.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/StorageSlot.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/Strings.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "@openzeppelin/contracts/utils/structs/EnumerableSet.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/access/Ownable.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/access/Ownable2Step.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/interfaces/IERC1363.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/interfaces/IERC165.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/interfaces/IERC20.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/utils/Context.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "@openzeppelin/contracts/utils/ReentrancyGuard.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/access/AccessControl.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/access/IAccessControl.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/governance/TimelockController.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/token/ERC1155/utils/ERC1155Holder.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/token/ERC721/IERC721Receiver.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/token/ERC721/utils/ERC721Holder.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/utils/Address.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/utils/Context.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/utils/Errors.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/utils/introspection/ERC165.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/interfaces/IERC1363.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/interfaces/IERC165.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/interfaces/IERC20.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/token/ERC20/IERC20.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "@openzeppelin/contracts/utils/introspection/IERC165.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/access/Ownable.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/Proxy.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/utils/Context.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/utils/Errors.sol"
+    ],
+    [
+      "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "ERC1967Proxy (vault)",
+      "@openzeppelin/contracts/utils/StorageSlot.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/access/Ownable.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/Proxy.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/utils/Context.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/utils/Errors.sol"
+    ],
+    [
+      "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "ERC1967Proxy (trUSD)",
+      "@openzeppelin/contracts/utils/StorageSlot.sol"
+    ]
+  ],
+  "MODIFIED": [
+    {
+      "addr": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "label": "ERC1967Proxy (vault)",
+      "file": "@openzeppelin/contracts/interfaces/IERC1967.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/interfaces/IERC1967.sol",
+        "+++ ERC1967Proxy (vault)/@openzeppelin/contracts/interfaces/IERC1967.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/IERC1967.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1967.sol)",
+        " ",
+        "-pragma solidity >=0.4.11;",
+        "+pragma solidity ^0.8.20;",
+        " ",
+        " /**"
+      ]
+    },
+    {
+      "addr": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "label": "ERC1967Proxy (vault)",
+      "file": "@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+        "+++ ERC1967Proxy (vault)/@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (proxy/beacon/IBeacon.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/IBeacon.sol)",
+        " ",
+        "-pragma solidity >=0.4.16;",
+        "+pragma solidity ^0.8.20;",
+        " ",
+        " /**"
+      ]
+    },
+    {
+      "addr": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "label": "ERC1967Proxy (vault)",
+      "file": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+        "+++ ERC1967Proxy (vault)/@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (proxy/ERC1967/ERC1967Utils.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.2.0) (proxy/ERC1967/ERC1967Utils.sol)",
+        " ",
+        "-pragma solidity ^0.8.21;",
+        "+pragma solidity ^0.8.22;",
+        " ",
+        " import {IBeacon} from \"../beacon/IBeacon.sol\";"
+      ]
+    },
+    {
+      "addr": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "label": "ERC1967Proxy (vault)",
+      "file": "@openzeppelin/contracts/utils/Address.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/utils/Address.sol",
+        "+++ ERC1967Proxy (vault)/@openzeppelin/contracts/utils/Address.sol",
+        "@@ -1,4 +1,4 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (utils/Address.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.2.0) (utils/Address.sol)",
+        " ",
+        " pragma solidity ^0.8.20;",
+        "@@ -141,5 +141,6 @@",
+        "             // The easiest way to bubble the revert reason is using memory via assembly",
+        "             assembly (\"memory-safe\") {",
+        "-                revert(add(returndata, 0x20), mload(returndata))",
+        "+                let returndata_size := mload(returndata)",
+        "+                revert(add(32, returndata), returndata_size)",
+        "             }",
+        "         } else {"
+      ]
+    },
+    {
+      "addr": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "label": "ERC1967Proxy (trUSD)",
+      "file": "@openzeppelin/contracts/interfaces/IERC1967.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/interfaces/IERC1967.sol",
+        "+++ ERC1967Proxy (trUSD)/@openzeppelin/contracts/interfaces/IERC1967.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (interfaces/IERC1967.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1967.sol)",
+        " ",
+        "-pragma solidity >=0.4.11;",
+        "+pragma solidity ^0.8.20;",
+        " ",
+        " /**"
+      ]
+    },
+    {
+      "addr": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "label": "ERC1967Proxy (trUSD)",
+      "file": "@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+        "+++ ERC1967Proxy (trUSD)/@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (proxy/beacon/IBeacon.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/IBeacon.sol)",
+        " ",
+        "-pragma solidity >=0.4.16;",
+        "+pragma solidity ^0.8.20;",
+        " ",
+        " /**"
+      ]
+    },
+    {
+      "addr": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "label": "ERC1967Proxy (trUSD)",
+      "file": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+        "+++ ERC1967Proxy (trUSD)/@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+        "@@ -1,6 +1,6 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (proxy/ERC1967/ERC1967Utils.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.2.0) (proxy/ERC1967/ERC1967Utils.sol)",
+        " ",
+        "-pragma solidity ^0.8.21;",
+        "+pragma solidity ^0.8.22;",
+        " ",
+        " import {IBeacon} from \"../beacon/IBeacon.sol\";"
+      ]
+    },
+    {
+      "addr": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+      "label": "ERC1967Proxy (trUSD)",
+      "file": "@openzeppelin/contracts/utils/Address.sol",
+      "diff": [
+        "--- upstream/@openzeppelin/contracts/utils/Address.sol",
+        "+++ ERC1967Proxy (trUSD)/@openzeppelin/contracts/utils/Address.sol",
+        "@@ -1,4 +1,4 @@",
+        " // SPDX-License-Identifier: MIT",
+        "-// OpenZeppelin Contracts (last updated v5.4.0) (utils/Address.sol)",
+        "+// OpenZeppelin Contracts (last updated v5.2.0) (utils/Address.sol)",
+        " ",
+        " pragma solidity ^0.8.20;",
+        "@@ -141,5 +141,6 @@",
+        "             // The easiest way to bubble the revert reason is using memory via assembly",
+        "             assembly (\"memory-safe\") {",
+        "-                revert(add(returndata, 0x20), mload(returndata))",
+        "+                let returndata_size := mload(returndata)",
+        "+                revert(add(32, returndata), returndata_size)",
+        "             }",
+        "         } else {"
+      ]
+    }
+  ],
+  "not_found_upstream": [],
+  "project_files": [
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "contracts/core/StakedTrUSD.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "contracts/core/TrUsdSilo.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "contracts/interfaces/IStakedTrUSD.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "contracts/interfaces/IStakedTrUSDCooldown.sol"
+    ],
+    [
+      "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+      "StakedTrUSD (vault impl)",
+      "contracts/interfaces/ITrUsdSiloDefinitions.sol"
+    ],
+    [
+      "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+      "TrUSD (token impl)",
+      "contracts/core/TrUSD.sol"
+    ],
+    [
+      "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+      "ToriMinting",
+      "contracts/core/ToriMinting.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "contracts/core/StakingRewardsDistributor.sol"
+    ],
+    [
+      "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+      "StakingRewardsDistributor",
+      "contracts/interfaces/IStakedTrUSD.sol"
+    ],
+    [
+      "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+      "ToriTimelock",
+      "contracts/governance/ToriTimelock.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "contracts/core/TrUsdSilo.sol"
+    ],
+    [
+      "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+      "TrUsdSilo",
+      "contracts/interfaces/ITrUsdSiloDefinitions.sol"
+    ]
+  ]
+}

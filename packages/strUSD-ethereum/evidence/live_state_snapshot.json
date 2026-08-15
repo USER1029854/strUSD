@@ -1,0 +1,105 @@
+{
+  "block": "0x1891747",
+  "block_dec": 25761607,
+  "vault": {
+    "proxy": "0x280839980a7eD0D7717F64125fE241012E5F5815",
+    "impl_live": "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+    "impl_expected": "0x521e98ba48e58d34293d9628e76c1b6e366906ff",
+    "asset": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+    "silo": "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+    "owner_defaultAdmin": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+    "pendingDefaultAdmin_raw": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "defaultAdminDelay": 86400,
+    "totalSupply": "44822874649276831360000096",
+    "totalAssets": "45444247994246966525207359",
+    "cooldownDuration": 604800,
+    "vestingAmount": "4385714285714285714285",
+    "lastDistributionTimestamp": 1786788131,
+    "unvested": "919172619047619047618",
+    "convertToAssets_1e18": "1013862903198715586",
+    "custom_slot3": "0x000000000001093a8076a700f7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+    "asset_balance_of_vault": "45445168994246966525207358"
+  },
+  "silo": {
+    "address": "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+    "stakingVault": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+    "trUSD": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+    "trUSD_balance": "6228260641460659552303"
+  },
+  "trUSD": {
+    "proxy": "0xd0580192E98eA6CEB9c7b6191Ed2E27560911697",
+    "impl_live": "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+    "impl_expected": "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+    "minter": "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+    "owner_defaultAdmin": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+    "defaultAdminDelay": 86400,
+    "totalSupply": "63963611354488585153386192",
+    "slot0_raw": "0x000000000000000000000001e16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e"
+  },
+  "minting": {
+    "address": "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+    "trUSD": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+    "owner_defaultAdmin": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+    "paused": 0,
+    "globalMaxMintPerBlock": "5000000000000000000000000",
+    "globalMaxRedeemPerBlock": "500000000000000000000000",
+    "stablesDeltaLimit": 0,
+    "custodians": [
+      "0x63392eab47926f6ee3e6aca285b367a952001cc7"
+    ],
+    "USDC_balance": "6557940500",
+    "USDT_balance": "0"
+  },
+  "custodian_eoa": {
+    "address": "0x63392eab47926f6ee3e6aca285b367a952001cc7",
+    "USDC": "126957324743",
+    "USDT": "100309174165",
+    "codesize": 0
+  },
+  "distributor": {
+    "address": "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+    "owner": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "operator": "0xa2adcd948dcfb8af6db60c43c1c1b841e6d7f006",
+    "stakingVault": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+    "trUSD_balance": "57014285714285714285783",
+    "allowance_to_vault": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+  },
+  "timelock": {
+    "address": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+    "minDelay": 86400
+  },
+  "safe": {
+    "address": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+    "threshold": 3,
+    "nonce": 17,
+    "singleton": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "guard": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "fallbackHandler": "0x000000000000000000000000fd0732dc9e303f09fcef3a7388ad10a83459ec99",
+    "owners": [
+      "0x84e1091066fbcd48f2f2d8a2b7f1726812d167b3",
+      "0xfafe7fe2d5b7ffc92159df1d07ca4d27a6b99693",
+      "0xb5afef3ae424336de90ec1127ff7fec239b02b72",
+      "0x9a450e8787dd4c0d77f630d79469bbea64eb5506",
+      "0x53789955237a39024fc740a4344102d0d5117e53"
+    ]
+  },
+  "pool": {
+    "address": "0x25a637C80AD90177d0B3fF28aa2D3F74F7165ccb",
+    "name": "strUSD/trUSD",
+    "A": 200,
+    "fee": 1000000,
+    "totalSupply_LP": "10034533022884109739034977",
+    "virtual_price": "1003651781625214241",
+    "coin0": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+    "coin1": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+    "claimed_bal0": "5077750011388878658827326",
+    "claimed_bal1": "4923046271123009177792190",
+    "actual_bal0": "5077761358986636880584434",
+    "actual_bal1": "4923064703275483410832858",
+    "admin_bal0": "11347597758221757108",
+    "admin_bal1": "18432152474233040668",
+    "factory": "0x6a8cbed756804b16e05e741edabd5cb544ae21bf",
+    "factory_admin": "0x40907540d8a6c65c637785e8f8b742ae6b0b9968"
+  }
+}

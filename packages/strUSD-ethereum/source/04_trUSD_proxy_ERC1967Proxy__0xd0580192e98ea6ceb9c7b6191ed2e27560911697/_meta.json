@@ -1,0 +1,90 @@
+{
+  "address": "0xd0580192e98ea6ceb9c7b6191ed2e27560911697",
+  "ContractName": "ERC1967Proxy",
+  "CompilerVersion": "v0.8.29+commit.ab55807c",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0xb1d133fe29255eb4ac9b05d647d49cd7f05ff631",
+  "ConstructorArguments": "",
+  "verified": true,
+  "files": [
+    {
+      "path": "@openzeppelin/contracts/access/Ownable.sol",
+      "bytes": 3102
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC1967.sol",
+      "bytes": 636
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol",
+      "bytes": 2311
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/beacon/IBeacon.sol",
+      "bytes": 472
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/beacon/UpgradeableBeacon.sol",
+      "bytes": 2219
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol",
+      "bytes": 1718
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "bytes": 6238
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/Proxy.sol",
+      "bytes": 2670
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol",
+      "bytes": 1965
+    },
+    {
+      "path": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
+      "bytes": 6546
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Address.sol",
+      "bytes": 6049
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Context.sol",
+      "bytes": 963
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Errors.sol",
+      "bytes": 896
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/StorageSlot.sol",
+      "bytes": 4182
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "paris"
+  }
+}

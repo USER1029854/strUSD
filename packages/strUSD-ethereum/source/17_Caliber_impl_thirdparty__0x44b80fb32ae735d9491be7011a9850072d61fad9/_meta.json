@@ -1,0 +1,249 @@
+{
+  "address": "0x44b80fb32ae735d9491be7011a9850072d61fad9",
+  "ContractName": "Caliber",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "150",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "0000000000000000000000000faeeceab0bcb63be2fe984ea8c77778989d53ea000000000000000000000000fd162a672928bf40e5a81f0d11501d2849841fa6",
+  "verified": true,
+  "files": [
+    {
+      "path": "src/caliber/Caliber.sol",
+      "bytes": 40139
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/contracts/access/manager/AccessManagedUpgradeable.sol",
+      "bytes": 5965
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/ReentrancyGuard.sol",
+      "bytes": 4766
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC721/utils/ERC721Holder.sol",
+      "bytes": 819
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC1155/utils/ERC1155Holder.sol",
+      "bytes": 1343
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "bytes": 6803
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/structs/EnumerableSet.sol",
+      "bytes": 33296
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "bytes": 32433
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "bytes": 13314
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+      "bytes": 24621
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManaged.sol",
+      "bytes": 1111
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC20Metadata.sol",
+      "bytes": 216
+    },
+    {
+      "path": "src/libraries/Errors.sol",
+      "bytes": 4190
+    },
+    {
+      "path": "src/interfaces/IWeirollVM.sol",
+      "bytes": 429
+    },
+    {
+      "path": "src/interfaces/ICoreRegistry.sol",
+      "bytes": 3453
+    },
+    {
+      "path": "src/interfaces/ICaliber.sol",
+      "bytes": 16683
+    },
+    {
+      "path": "src/interfaces/IMachineEndpoint.sol",
+      "bytes": 710
+    },
+    {
+      "path": "src/interfaces/IMakinaGovernable.sol",
+      "bytes": 4327
+    },
+    {
+      "path": "src/interfaces/IOracleRegistry.sol",
+      "bytes": 3815
+    },
+    {
+      "path": "src/interfaces/ISwapModule.sol",
+      "bytes": 1920
+    },
+    {
+      "path": "src/utils/MakinaContext.sol",
+      "bytes": 339
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/AuthorityUtils.sol",
+      "bytes": 1376
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAccessManager.sol",
+      "bytes": 16579
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+      "bytes": 1215
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+      "bytes": 9279
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol",
+      "bytes": 4182
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC721/IERC721Receiver.sol",
+      "bytes": 997
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165.sol",
+      "bytes": 879
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155Receiver.sol",
+      "bytes": 2599
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Errors.sol",
+      "bytes": 896
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/LowLevelCall.sol",
+      "bytes": 5547
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Arrays.sol",
+      "bytes": 35165
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+      "bytes": 1973
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+      "bytes": 34940
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "bytes": 2781
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+      "bytes": 4454
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/cryptography/Hashes.sol",
+      "bytes": 1033
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "bytes": 684
+    },
+    {
+      "path": "src/interfaces/IBridgeController.sol",
+      "bytes": 3729
+    },
+    {
+      "path": "src/interfaces/IMakinaContext.sol",
+      "bytes": 185
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/manager/IAuthority.sol",
+      "bytes": 483
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+      "bytes": 871
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Comparators.sol",
+      "bytes": 443
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/SlotDerivation.sol",
+      "bytes": 5317
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+      "bytes": 182
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+      "bytes": 193
+    }
+  ],
+  "settings": {
+    "remappings": [
+      "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@wormhole/sdk/=lib/wormhole-solidity-sdk/src/",
+      "@enso-weiroll/=lib/enso-weiroll/contracts/",
+      "@layerzerolabs/oft-evm/=lib/devtools/packages/oft-evm/",
+      "@layerzerolabs/oapp-evm/=lib/devtools/packages/oapp-evm/",
+      "@layerzerolabs/test-evm/=lib/devtools/packages/test-devtools-evm-foundry/",
+      "@layerzerolabs/lz-evm-protocol-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/protocol/",
+      "@layerzerolabs/lz-evm-oapp-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/oapp/",
+      "@layerzerolabs/lz-evm-messagelib-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/messagelib/",
+      "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+      "LayerZero-v2/=lib/LayerZero-v2/",
+      "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+      "devtools/=lib/devtools/packages/toolbox-foundry/src/",
+      "ds-test/=lib/wormhole-solidity-sdk/lib/forge-std/lib/ds-test/src/",
+      "enso-weiroll/=lib/enso-weiroll/contracts/",
+      "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "openzeppelin-contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/",
+      "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+      "wormhole-solidity-sdk/=lib/wormhole-solidity-sdk/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 150
+    },
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "ipfs",
+      "appendCBOR": true
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "cancun",
+    "viaIR": false
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "address": "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e",
+  "ContractName": "ToriMinting",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000d0580192e98ea6ceb9c7b6191ed2e2756091169700000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000002b5e3af16b18800000000000000000000000000000000000000000000000000004563918244f400000000000000000000000000000c6bbfd2d5666d44bf28580edeec0263692c83160000000000000000000000000000000000000000000000000000000000000002000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000002b5e3af16b18800000000000000000000000000000000000000000000000000004563918244f4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000002b5e3af16b18800000000000000000000000000000000000000000000000000004563918244f40000",
+  "verified": true,
+  "files": [
+    {
+      "path": "@openzeppelin/contracts/access/AccessControl.sol",
+      "bytes": 7028
+    },
+    {
+      "path": "@openzeppelin/contracts/access/extensions/AccessControlDefaultAdminRules.sol",
+      "bytes": 14734
+    },
+    {
+      "path": "@openzeppelin/contracts/access/extensions/IAccessControlDefaultAdminRules.sol",
+      "bytes": 8171
+    },
+    {
+      "path": "@openzeppelin/contracts/access/IAccessControl.sol",
+      "bytes": 3343
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC1271.sol",
+      "bytes": 656
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC1363.sol",
+      "bytes": 4454
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC165.sol",
+      "bytes": 193
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC20.sol",
+      "bytes": 182
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC5313.sol",
+      "bytes": 435
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "bytes": 684
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "bytes": 2781
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "bytes": 10075
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Arrays.sol",
+      "bytes": 20900
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Comparators.sol",
+      "bytes": 443
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Context.sol",
+      "bytes": 963
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+      "bytes": 7812
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol",
+      "bytes": 4251
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "bytes": 879
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "bytes": 871
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/math/Math.sol",
+      "bytes": 31914
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/math/SafeCast.sol",
+      "bytes": 34943
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/math/SignedMath.sol",
+      "bytes": 2613
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Panic.sol",
+      "bytes": 1973
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Pausable.sol",
+      "bytes": 2706
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+      "bytes": 3384
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/SlotDerivation.sol",
+      "bytes": 5323
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/StorageSlot.sol",
+      "bytes": 4182
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Strings.sol",
+      "bytes": 19280
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/structs/EnumerableSet.sol",
+      "bytes": 29625
+    },
+    {
+      "path": "contracts/core/ToriMinting.sol",
+      "bytes": 28737
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    }
+  }
+}

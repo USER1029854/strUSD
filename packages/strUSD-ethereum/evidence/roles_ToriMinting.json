@@ -1,0 +1,213 @@
+{
+  "0xe16b821b9f6b0a6f06a2c4a61d5d1f71cfa53f1e": {
+    "current": [
+      {
+        "role": "DEFAULT_ADMIN_ROLE",
+        "role_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "account": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "granted_block": 25275492,
+        "granted_by": "0x9b35af71d77eaf8d7e40252370304687390a1a52",
+        "tx": "0xd6feec83fa7cb7cecc2bf17777a81ba245428daa0e68eabc4706cf709a09a14f"
+      },
+      {
+        "role": "TIMELOCK_ADMIN_ROLE",
+        "role_hash": "0x5f58e3a2316349923ce3780f8d587db2d72378aed66a8261c916544fa6846ca5",
+        "account": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0x2ba9857e5b1099f3809e0304a8f789659e7a8f70",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0xc885cfbb77414813dda6142db7aa8a957b533bc9",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "GATEKEEPER_ROLE",
+        "role_hash": "0x3c63e605be3290ab6b04cfc46c6e1516e626d43236b034f09d7ede1d017beb0c",
+        "account": "0xb0444060adcc379e57b72c5eb7e09530351b183d",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "GATEKEEPER_ROLE",
+        "role_hash": "0x3c63e605be3290ab6b04cfc46c6e1516e626d43236b034f09d7ede1d017beb0c",
+        "account": "0x5a54bbae78a3f043a1a41d6f9eb39fb2a1f766c7",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "0x85e8f2d6819d6b24108062d87ea08f54651bcb8960d98062d3faf96e7873b8b9",
+        "role_hash": "0x85e8f2d6819d6b24108062d87ea08f54651bcb8960d98062d3faf96e7873b8b9",
+        "account": "0x39c9106e9be3622104a1ab97f3fcc88b65874213",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "0x8619cecd8b9e095ab43867f5b69d492180450fe862e6b50bfbfb24b75dd84c8a",
+        "role_hash": "0x8619cecd8b9e095ab43867f5b69d492180450fe862e6b50bfbfb24b75dd84c8a",
+        "account": "0x541d53bc10213ff7835b3393f6e74baaefca3cf6",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0x7713ba984fdfd4053ace737761de903b10c351ab",
+        "granted_block": 25301296,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0xca4317c842b5d52fd0cb3a5b11d9f8fe8281fbce",
+        "granted_block": 25301296,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0xd5b369fbef4bbf8ac0b3c0faf4b3efde0bc2f3ec",
+        "granted_block": 25301296,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0x3b45316d817a97e401d3e2649983d73e15a3471e",
+        "granted_block": 25301296,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      }
+    ],
+    "history": [
+      {
+        "kind": "grant",
+        "role": "DEFAULT_ADMIN_ROLE",
+        "role_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "account": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "sender": "0x9b35af71d77eaf8d7e40252370304687390a1a52",
+        "block": 25275492,
+        "tx": "0xd6feec83fa7cb7cecc2bf17777a81ba245428daa0e68eabc4706cf709a09a14f"
+      },
+      {
+        "kind": "grant",
+        "role": "TIMELOCK_ADMIN_ROLE",
+        "role_hash": "0x5f58e3a2316349923ce3780f8d587db2d72378aed66a8261c916544fa6846ca5",
+        "account": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0x2ba9857e5b1099f3809e0304a8f789659e7a8f70",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0xc885cfbb77414813dda6142db7aa8a957b533bc9",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "GATEKEEPER_ROLE",
+        "role_hash": "0x3c63e605be3290ab6b04cfc46c6e1516e626d43236b034f09d7ede1d017beb0c",
+        "account": "0xb0444060adcc379e57b72c5eb7e09530351b183d",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "GATEKEEPER_ROLE",
+        "role_hash": "0x3c63e605be3290ab6b04cfc46c6e1516e626d43236b034f09d7ede1d017beb0c",
+        "account": "0x5a54bbae78a3f043a1a41d6f9eb39fb2a1f766c7",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "0x85e8f2d6819d6b24108062d87ea08f54651bcb8960d98062d3faf96e7873b8b9",
+        "role_hash": "0x85e8f2d6819d6b24108062d87ea08f54651bcb8960d98062d3faf96e7873b8b9",
+        "account": "0x39c9106e9be3622104a1ab97f3fcc88b65874213",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "0x8619cecd8b9e095ab43867f5b69d492180450fe862e6b50bfbfb24b75dd84c8a",
+        "role_hash": "0x8619cecd8b9e095ab43867f5b69d492180450fe862e6b50bfbfb24b75dd84c8a",
+        "account": "0x541d53bc10213ff7835b3393f6e74baaefca3cf6",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      },
+      {
+        "kind": "grant",
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0x7713ba984fdfd4053ace737761de903b10c351ab",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25301296,
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "kind": "grant",
+        "role": "MINTER_ROLE",
+        "role_hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+        "account": "0xca4317c842b5d52fd0cb3a5b11d9f8fe8281fbce",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25301296,
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "kind": "grant",
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0xd5b369fbef4bbf8ac0b3c0faf4b3efde0bc2f3ec",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25301296,
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      },
+      {
+        "kind": "grant",
+        "role": "REDEEMER_ROLE",
+        "role_hash": "0x44ac9762eec3a11893fefb11d028bb3102560094137c3ed4518712475b2577cc",
+        "account": "0x3b45316d817a97e401d3e2649983d73e15a3471e",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25301296,
+        "tx": "0x335ab04b07523fffb16417d0f57b112659cde82d9031e936e7e00fb88a5b0a6d"
+      }
+    ],
+    "truncated": false
+  }
+}

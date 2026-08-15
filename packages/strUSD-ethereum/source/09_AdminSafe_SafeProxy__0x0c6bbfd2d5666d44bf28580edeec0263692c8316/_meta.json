@@ -1,0 +1,41 @@
+{
+  "address": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+  "ContractName": "SafeProxy",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "ConstructorArguments": "",
+  "verified": true,
+  "files": [
+    {
+      "path": "contracts/proxies/SafeProxy.sol",
+      "bytes": 2029
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": false,
+      "runs": 200
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "metadata": {
+      "useLiteralContent": true
+    },
+    "libraries": {}
+  }
+}

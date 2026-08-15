@@ -1,0 +1,86 @@
+{
+  "address": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+  "ContractName": "ToriTimelock",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "00000000000000000000000000000000000000000000000000000000000151800000000000000000000000000c6bbfd2d5666d44bf28580edeec0263692c831600000000000000000000000060226cbb34445143e5f923abe2d42e5df852d065",
+  "verified": true,
+  "files": [
+    {
+      "path": "@openzeppelin/contracts/access/AccessControl.sol",
+      "bytes": 7028
+    },
+    {
+      "path": "@openzeppelin/contracts/access/IAccessControl.sol",
+      "bytes": 3343
+    },
+    {
+      "path": "@openzeppelin/contracts/governance/TimelockController.sol",
+      "bytes": 16324
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol",
+      "bytes": 2599
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC1155/utils/ERC1155Holder.sol",
+      "bytes": 1319
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC721/IERC721Receiver.sol",
+      "bytes": 997
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC721/utils/ERC721Holder.sol",
+      "bytes": 795
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Address.sol",
+      "bytes": 5996
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Context.sol",
+      "bytes": 963
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Errors.sol",
+      "bytes": 896
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/ERC165.sol",
+      "bytes": 879
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "bytes": 871
+    },
+    {
+      "path": "contracts/governance/ToriTimelock.sol",
+      "bytes": 2413
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    }
+  }
+}

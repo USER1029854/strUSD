@@ -1,0 +1,104 @@
+{
+  "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "ContractName": "Safe",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "GNU LGPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "verified": true,
+  "files": [
+    {
+      "path": "contracts/Safe.sol",
+      "bytes": 21866
+    },
+    {
+      "path": "contracts/base/Executor.sol",
+      "bytes": 1425
+    },
+    {
+      "path": "contracts/base/FallbackManager.sol",
+      "bytes": 4058
+    },
+    {
+      "path": "contracts/base/GuardManager.sol",
+      "bytes": 2937
+    },
+    {
+      "path": "contracts/base/ModuleManager.sol",
+      "bytes": 8522
+    },
+    {
+      "path": "contracts/base/OwnerManager.sol",
+      "bytes": 6823
+    },
+    {
+      "path": "contracts/common/Enum.sol",
+      "bytes": 274
+    },
+    {
+      "path": "contracts/common/NativeCurrencyPaymentFallback.sol",
+      "bytes": 583
+    },
+    {
+      "path": "contracts/common/SecuredTokenTransfer.sol",
+      "bytes": 1670
+    },
+    {
+      "path": "contracts/common/SelfAuthorized.sol",
+      "bytes": 543
+    },
+    {
+      "path": "contracts/common/SignatureDecoder.sol",
+      "bytes": 1694
+    },
+    {
+      "path": "contracts/common/Singleton.sol",
+      "bytes": 580
+    },
+    {
+      "path": "contracts/common/StorageAccessible.sol",
+      "bytes": 2371
+    },
+    {
+      "path": "contracts/external/SafeMath.sol",
+      "bytes": 1754
+    },
+    {
+      "path": "contracts/interfaces/IERC165.sol",
+      "bytes": 659
+    },
+    {
+      "path": "contracts/interfaces/ISignatureValidator.sol",
+      "bytes": 861
+    }
+  ],
+  "settings": {
+    "evmVersion": "istanbul",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs",
+      "useLiteralContent": true
+    },
+    "optimizer": {
+      "enabled": false,
+      "runs": 200
+    },
+    "remappings": [],
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    }
+  }
+}

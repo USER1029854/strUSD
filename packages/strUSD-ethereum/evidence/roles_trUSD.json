@@ -1,0 +1,43 @@
+{
+  "0xd0580192E98eA6CEB9c7b6191Ed2E27560911697": {
+    "current": [
+      {
+        "role": "DEFAULT_ADMIN_ROLE",
+        "role_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "account": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "granted_block": 25275271,
+        "granted_by": "0x9b35af71d77eaf8d7e40252370304687390a1a52",
+        "tx": "0x80e2db11e43b547e1e77ab10ca8fb79849bb1694005bf5b9a3c2c47df93f92c7"
+      },
+      {
+        "role": "TIMELOCK_ADMIN_ROLE",
+        "role_hash": "0x5f58e3a2316349923ce3780f8d587db2d72378aed66a8261c916544fa6846ca5",
+        "account": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+        "granted_block": 25279002,
+        "granted_by": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      }
+    ],
+    "history": [
+      {
+        "kind": "grant",
+        "role": "DEFAULT_ADMIN_ROLE",
+        "role_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "account": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "sender": "0x9b35af71d77eaf8d7e40252370304687390a1a52",
+        "block": 25275271,
+        "tx": "0x80e2db11e43b547e1e77ab10ca8fb79849bb1694005bf5b9a3c2c47df93f92c7"
+      },
+      {
+        "kind": "grant",
+        "role": "TIMELOCK_ADMIN_ROLE",
+        "role_hash": "0x5f58e3a2316349923ce3780f8d587db2d72378aed66a8261c916544fa6846ca5",
+        "account": "0x7af35ab3e5373da511c5f1331f44335a36da1a55",
+        "sender": "0x0c6bbfd2d5666d44bf28580edeec0263692c8316",
+        "block": 25279002,
+        "tx": "0x449133c95b6f39407e8162e586438981874c3474baaf8c00032f7833712faff8"
+      }
+    ],
+    "truncated": false
+  }
+}

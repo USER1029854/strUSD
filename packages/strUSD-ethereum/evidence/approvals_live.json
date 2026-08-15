@@ -1,0 +1,4248 @@
+{
+  "trUSD": {
+    "large_live_approvals": [
+      {
+        "owner": "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2d3dabae14732cd9a53325a008aee4af59b193a6",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2ed473f528e5b320f850d17adfe0e558f0298aa9",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender": "0x43a437cf73187303ec024b61ddf98d27448b9722",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender": "0xa09482f2f6cb5f2177b05144bc276d06b8b818eb",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x89c6340b1a1f4b25d36cd8b063d49045caf3f818",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x685527c551cc40ce1f1c9818cd8683307076e4ed",
+        "spender_kind": "contract",
+        "spender_name": "FeeForwarder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4a6c312ec70e8747a587ee860a0353cd42be0ae0",
+        "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+        "spender_kind": "contract",
+        "spender_name": "Morpho",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0xac4c6e212a361c968f1725b4d055b47e63f80b75",
+        "spender_kind": "contract",
+        "spender_name": "RedSnwapper",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender": "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x250a64de7cd5c7785800c700e1171c57e8bad0dd",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc301968827f4cd56622df646878e08941cb39e91",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc0fc3ddfec95ca45a0d2393f518d3ea1ccf44f8b",
+        "spender": "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110",
+        "spender_kind": "contract",
+        "spender_name": "GPv2VaultRelayer",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc301968827f4cd56622df646878e08941cb39e91",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6a000f20005980200259b80c5102003040001068",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xed581504abd4e943897a03d74fa8167cf0203fe5",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0xe69b860fb5f12552b9c7675966ef9522fb734232",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x20f6ee51340adeed01a59b0e65cb3703f3dc860c",
+        "spender_kind": "contract",
+        "spender_name": "DexAggregator",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x17be4880e76be500a3f1cc0aee297729ff7f94a8",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16c6521dff6bab339122a0fe25a9116693265353",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender": "0xa09482f2f6cb5f2177b05144bc276d06b8b818eb",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3c863668a5b107429faf177dfba17408f013a972",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x65a8498793de230e4c3656cfd738cd2f40515a8b",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender": "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc1b230e364cd3f9c9d77193ec128086916a1e716",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa8a697f7fec0e99c1e6d82add6c80aafb07da60e",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16c6521dff6bab339122a0fe25a9116693265353",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa36addf249e54a637707a3258ceca0601a8764f0",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x6a000f20005980200259b80c5102003040001068",
+        "spender_kind": "contract",
+        "spender_name": "AugustusV6",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6a000f20005980200259b80c5102003040001068",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5ffd71ada755cb2e0635adda04fde47a56fc4dc1",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x50d3865a63d52c0a54e4679949647ea752107390",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x49e55995ef73717895a638074de5af89fa1e301c",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x06cff7088619c7178f5e14f0b119458d08d2f5ef",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x50d3865a63d52c0a54e4679949647ea752107390",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd226997439ecfbeff8e110c8c78c8a7eefd19f89",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x06cff7088619c7178f5e14f0b119458d08d2f5ef",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xae0562f6349e1b574a75248bd53848a3039751aa",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x824555fdbed01c349758e17b2095f206e832d728",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6e74053a3798e0fc9a9775f7995316b27f21c4d2",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6e74053a3798e0fc9a9775f7995316b27f21c4d2",
+        "spender": "0x56c526b0159a258887e0d79ec3a80dfb940d0cd7",
+        "spender_kind": "contract",
+        "spender_name": "CurveDeposit&amp;StakeZap",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x138df85038d8e72a391da7c686f95d9fe2e0c9f9",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x56c526b0159a258887e0d79ec3a80dfb940d0cd7",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x56c526b0159a258887e0d79ec3a80dfb940d0cd7",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2cc4e9d6d5656205f9b3206287945c3ca97dc6ce",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x950fd558f47e234a2fde23b7d61f7ccdbcb4a86f",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x99719e434ec7e5bf587599e4ca55817b3baceb8a",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x9640c8dd3b96fc35e08ddeba4d04637ba096c426",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7c1d8e7ea0998c21bd59d1ca94006c44b55a41bd",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb2b9aecda27f3db258ca9b898991e30146203ba3",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0xa929c559e5e6537359680f39cb4e3708e1a14dd1",
+        "spender_kind": "contract",
+        "spender_name": "AggregatorGuard",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0d00ebc8243408ce43e2a587fc59a781808ca7af",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x50cfe7c1938db66a1a6d2e86d36f39fbef3d5c4a",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0430c3744a4cde002f354cbfb09c47c699aee5da",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xab94ae122ad68cef51c6e8adc850edaa0ddd8b29",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x792c68efa4f64c3289d96020e5a2ad5a2d0fecca",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1b0d666d4651d9c38ebb95430fa6ee5c2b186ba1",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc0a5003b5c58efec66d68ae6af4d7203c575f2a9",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xacfe169f4eae5557df76729ae6b0224f62989080",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000000000762339537bd0fd01e44f661bd8f67",
+        "spender": "0x00000000003ae1c51aad751c3ecc931edad7009e",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x08ad0eadfc5643a944538f6b19e3cc3e5c4f4997",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6a457d533f83511fd6ae7dc813b88be85cbbc060",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6a457d533f83511fd6ae7dc813b88be85cbbc060",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x49c1bf410a6a70047fb67228a31d0a842f077764",
+        "spender": "0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x76e4ad4a6b04d99e7ed47580007bd9382a380857",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xecc6e6c88f658760e3cbc9328697a04612952637",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x49e55995ef73717895a638074de5af89fa1e301c",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xfce566e23aff8e7c8fa1242ae6c652da67f5a97e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe35c3164fb816f9d7dcf31b2127d2f68c5a1e137",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x76bcfe93d0ff470cb9461bba083f7427995b668c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7314adb0d899ec4dad14b07c1d065361490ce9fa",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd981ab96b724d563530b76e36a56366e7093a0db",
+        "spender": "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110",
+        "spender_kind": "contract",
+        "spender_name": "GPv2VaultRelayer",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4701d4f6a1cdc6c99771d612429cf3a4540ec527",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0ebcddc38cf2131aecd3b99122df6fab6aed1dc4",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xff368efab94d8890691afaeadb5f817585848109",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x275e9a3f28ee041698420b9abb23622107d3cda2",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc32b7438b3df7844c9ee799930a2224fe6e26426",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x006d0e0d006109f0020f3050000a713780b7b000",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x941d795f9c3a947c67e2402450eab0b6cd92d422",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xac206dfe89faf2f394af56df6407ebb9053db240",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x461bed1c0962cbcc4484be93030a0ea54be6d733",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x95ef50b9a7e4f62ebd562ed7581953dd83d05629",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4408dc67e85b229af48da4ce56d8892e76ded2e",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7b0b35b416631f05f321fe74990817dca81cabde",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xde64c94dba3b73afc17e99862b7dd46c9a6b614d",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x140882b6e1c999789a64de182df142b72bc9415b",
+        "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+        "spender_kind": "contract",
+        "spender_name": "AggregationRouterV6",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf938c79460bcccdf9dd7a11676f21bc22e97c023",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xebc8e9acee7da022ce79c3b80f86d339786b5f07",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0c7cc279946482825b86f6058ddbef39d4a39c61",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc06ebbefd94032b85424d51906e2a335efae264b",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x30fdf01b0fc4ee1089077726a1846955c07a1af4",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4053bb231e13eb1c67a460d2ad2a3739b12144d9",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd633e28897664c3398440d84c5ade13c195b259b",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x48288004e9bf668acf4fc59ccd180a1525fd57b4",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4acb6c4321253548a7d4bb9c84032cc4ee04bfd7",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x74de5d4fcbf63e00296fd95d33236b9794016631",
+        "spender": "0x111111125421ca6dc452d289314280a0f8842a65",
+        "spender_kind": "contract",
+        "spender_name": "AggregationRouterV6",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7e8cd01487486d2a39d6d7dc255b4ae7a030454c",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2b1b5996489f6c407d4a8e5113fbe8565f48ed8d",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xcc88b03f34b86851cfc8d43c3b8ad8fccea5cd7f",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x77253af30170bbee2b117ba93c80fc8c7c92ee49",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x95cd6f5b101aed50b446246aa1bd8b51e95ccf8e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa93e1401f3ebabcff60140f5e853ddc3618d0d26",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x52b335fd4d229c4b4ffa6190526e4b5fb8e3fb09",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x05997dc1614282deb3b5ab52e0d73a1a4f6b6cfd",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x59da89baee7c773f991731fca0a8bba58d511c05",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000000bd77f6e331c01e5ca4d13ac8f31f0020",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000000bd77f6e331c01e5ca4d13ac8f31f0020",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000000bd77f6e331c01e5ca4d13ac8f31f0020",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0a769b97f8ab7fd59b509782bdacee792bdc84fb",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x30f6b7197471ad356269800f2a507e2317a2715e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x87c17047b83add56324ebf82d7b2e9a5e65ce19b",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2f4dc9faf507cb3c57bc625605d9b4070a0130f1",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc194556fde191151c9e7ddcadecb1931e9dbe717",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2ed76efe908241ac4949c50eddbd262a84c9d132",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x719a143654a0c4621f49fa77077800ef3f5c3b40",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x74de5d4fcbf63e00296fd95d33236b9794016631",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x582d78398962d0a2e582c477c667c93752752e1c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc0a26b567430e1b4708a26677c07b04e94e37a8c",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa3ac4e6eb2b8958505c530794541745ed0bf2aa9",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8a9c2147dbb5b8dc810985c1f698e06c996e51a0",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2f62590710d57a9432b62d490cda755e2980ac28",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb2e1e0b7aa5cff77d5f2aac3969e4d9a741347df",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb2e1e0b7aa5cff77d5f2aac3969e4d9a741347df",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x17424ccccae665fa85c3d424540e9fa87a5af3a5",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xae0562f6349e1b574a75248bd53848a3039751aa",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x17424ccccae665fa85c3d424540e9fa87a5af3a5",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf662cef369fec7362c308e8d2d65c00929a60c44",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf40b0536458525f7d79ef4ae2679eff807219d0c",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xdcc0f9ae904fd127e6bb6cfd4405e324932373ff",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc7cc6c320afb5d34408fc640a7ebcd497a0a3b63",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3e36611e0485141c85812c83859e45c7ab31de3d",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd379658653090d0a3a2d2e06bcc2b7e1301ab1a7",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3f56e94e01998f355941d2fa4174c5c6e8564c54",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x59af7403bdd0ff848a45298e747cde70ace77b80",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb51a522d7c24f468ac60c8d0bfdd0ba7a27af06f",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2f978842ad6d5529dc462423dcaa7fadca2931ed",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4dbd02f6d2f6d912ae397973afdc8b402e554be7",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5319b85c8410c7a62891e28dd39c798cd68a6951",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x852eaaa4afe4df7547dcca7c08a5c1a9f05e70d1",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x66028b6ae3d482ecb78b9129e04c38414ef313d3",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8d79047775d8d5991f474248821d147e3e1f68f5",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4201795b3bd6abcd6e6329f4e9f36eb3729304dc",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf12b0aeff58f70721c8107bbbe113e0feeb536f0",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1cb8cad547943b858273f9db93233fd569ef8982",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe7637edb1799e35d5c2eaec2cc84ebf4fa32d277",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x27aac4fead08890da2478a7b568fc0de420b60fa",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xac5c7590e70b5a6fdc28452d54155b824dc879a6",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf7b77d304e53d4bb404d39c1393044a17e72b9e6",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3b90a0c46231892afc0aba1b686c7165157b96c0",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x484bc7e68bfdb2e2d3468ffa228cff5a0cea7f54",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x78dcc24af29714b6a21ccddec9ae1372f00532d5",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xfe717389b471857b5c547471651e1772b04aaf3a",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc149947a26903f09becae5fca3653e22789b76fb",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x180c3d3d161f2444449f5bbccc961146377af2fb",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3bc24ef63d0a17962803003fb4dbe26c96c75adf",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x87bad2a42e095749c44edd45e543b3ec31132fea",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf713e588c813c876f1a5d35aa27e038feb53983e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x22bad58acd3282182060cb97b9cf66f0285f2f2b",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd6a30dc881a2eb1bf3b1f48f5cbdfeccac3e3b0d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xea04abdd0e1de0cb9dc044e2beb751b296b6389b",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xee3face170f3d35eae10a6952744654c28335cd8",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x76e4ad4a6b04d99e7ed47580007bd9382a380857",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x950fd558f47e234a2fde23b7d61f7ccdbcb4a86f",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x9640c8dd3b96fc35e08ddeba4d04637ba096c426",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x704eead501577b8095d28bb0a530edd57ccf2eb3",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16c6521dff6bab339122a0fe25a9116693265353",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3212de53a199194e75a46220eed6234ce215a019",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x240d6ce8edf36fdc534c920238512b9c0ca96606",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x006d0e0d006109f0020f3050000a713780b7b000",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1cf7cf330e142808fde3ee3acf1d48c9e0c1acc4",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe0c3e73eba365224d73052b902e89070964b8872",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x332b07e469684d9928463f1237a15e0190a8c9bd",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe9628990b6f897c3d5cb9d32bcf940a5bb85380e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3c933bb1e8a2662059d7d3ffce6002414d62fb0f",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xbf1b1d11cbf750b10e0587e83c1c336b196fafc2",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x540127d6b47f75d7881c854ab561b4e113464bf3",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x86ec5fe96398c007f72910ed3eb36727d754fc4d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2672a24ca133e143636dab46a1328a1979667230",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5d797f552aee026e0892094ca90574bfff7a23d9",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xdbae7a3d11386841794a3d37dc4df6723582056f",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe2a3f3f37862fc74938ed849f9335aac07a33054",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc908ebd8d0c40546e8e3ca3f3a80dbc1e8fa01e5",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3ac7548e68bcb9b27881c28dbf472621857fec21",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x082738d007001080a00099a000004f3006152085",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x81463b0f960f247f704377661ec81c1fd65b5128",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x9a450e8787dd4c0d77f630d79469bbea64eb5506",
+        "spender": "0x56c526b0159a258887e0d79ec3a80dfb940d0cd7",
+        "spender_kind": "contract",
+        "spender_name": "CurveDeposit&amp;StakeZap",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2b062e868df35d6b9749e3d9062ab2313b3c1a5f",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4a3f4cc42ff0b8a18474c68031d4ce46605bd86d",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1429f66ce060177239f545b4d533ac0425927103",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd3a65211d3e6b2c283d988792c3a4cfa81ff1ce8",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5e55ef642fdad9c95fc4f9a8922532b6204e9f01",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5226916703437e99d0707c8b69ea0587dab3ea6a",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x488f8b15ea2a27b9570fb4992e696baaf390e453",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x57d2dc1eb013277e664357420e6951845f7ba73b",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x475a7756523d1ef0f19070b9141ab5daeff63082",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x50cfe7c1938db66a1a6d2e86d36f39fbef3d5c4a",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xdbf049b470e7cdb1bfc19d9ca15b1c8c1128aa20",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe87c6f39881d5bf51cf46d3dc7e1c1731c2f790a",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2453a54dbd69015257f178cc4fb90e53556ff8e3",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0de300c55a469856af6e97de8df44c9293cff6ab",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x68047f077ca2c71d6a6c03afaf87e438e07bdf84",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x48aa9d67cb713804c005516bca7769c159d7897c",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000f91109c4d0007e90000d9facad5298a0cac",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x93b4bd85effbcaf02ab7df734f509883b4e3dab3",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xddf0691f08b26a3e12d84bec33d7fe0ccf05291e",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xf9bb823a2eaa181ab89b79cea6301274368999b4",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x53e0181432e2e0908c9f3ee09c6b9b26e452438a",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x024860b646a1221a802df406f8a6acadd2c37622",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1d9c4116e5784036dbd15bced8aff88970b4a598",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1d9c4116e5784036dbd15bced8aff88970b4a598",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x221b25a4645ce4a91b5fc3e57ee68b479afd6d0e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb2d8a20e8e7ce0d3bfbb45bdc42f7a50e5028c52",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1149c31f5299557b827ca8406ab6ac5fd471cc1d",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa7eaa134207bed90659ed24ef92d41617e624087",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb67f2c495f0430a23a13fef8e27f5946afc2f9af",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x981b3502ee473540191cd18801f3ac107fba66e5",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb1aec42624fc28e0d16ee232ea6b4f1abe3173bc",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x524183187c3c5c70ad4b92b1bb73317368bbae43",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x65e71f8b06ddfb3dd385d88fe327afa2699246d4",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x81ed0fcd7dad3e166d3d11a4fd0e93f92df0e34b",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x282f56797e5a00a485e277be8af81f93990e8eba",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0747053133c21f411f68840e25d0958a787a491a",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0ad76797ea58f20f91179a0b183e8b6c1cd90966",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x65e8416f317b6601641046c2ccb5863bd4c53d8a",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7e852896312024c49d8fd0278d792723c9eb3be3",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb57c1ec4b93fbce28654c8f4c46e385827099bec",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0f5994afdf8c01351a37e501cd28a961d76da66e",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x455cd28604b99100d3c89263567984e594e8c88f",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x64beecf135503e5a8e358b164dae3e62b0c8b8e2",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x74de5d4fcbf63e00296fd95d33236b9794016631",
+        "spender": "0x337685fdab40d39bd02028545a4ffa7d287cc3e2",
+        "spender_kind": "contract",
+        "spender_name": "MayanForwarder2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x337685fdab40d39bd02028545a4ffa7d287cc3e2",
+        "spender": "0xa929c559e5e6537359680f39cb4e3708e1a14dd1",
+        "spender_kind": "contract",
+        "spender_name": "AggregatorGuard",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7b940cc6e58b5a6faf537a04ab53e9c06ff82746",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xbb6e896d8dc00fd9e163d178614f472346897b98",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0633ab9278d89f655d9bfdeca7ade7e19001a65a",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8d79047775d8d5991f474248821d147e3e1f68f5",
+        "spender": "0xf75584ef6673ad213a685a1b58cc0330b8ea22cf",
+        "spender_kind": "contract",
+        "spender_name": "EnsoRouter",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x66c0d9152209b51977047b9dc3b0b5bf2339b67c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xcf2c0ec20a6aeef04e898a31693e889f8094971d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x304856144a8cc390cd59c76f7df2dcd8174ba549",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd8520793cb8bfea02b3f28ba99768926949cf1dd",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x228edd2c5ef8253efa1b9bd12df0209de26b86bc",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0xf75584ef6673ad213a685a1b58cc0330b8ea22cf",
+        "spender_kind": "contract",
+        "spender_name": "EnsoRouter",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x726e3244e2a73405ce13d82862d81e1c5dd0004e",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5046aaba361e5ffcae3316f5b783f62be9999999",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x98d11b91fcfc9891a86f9af4f02c4a317bfdb473",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xec15944302fed0932693cd112f9c01601288addd",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xda42f23979c267d76a06146a779cceae1e804740",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xbafe86fd2b4aa4f76a3c76c23237dc195ba245a4",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8c428ad2d4db4b044ea140433e074dcb4e88e7cd",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x10d55b887be07264d8e8845faa1d1fa5f515e20d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x98800a7a192fa75b0ba26ced76abdc2bbb7f1d41",
+        "spender": "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be",
+        "spender_kind": "contract",
+        "spender_name": "RelayApprovalProxyV3",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x021130479e51b266bd51a11e9cbf47b686a5c1c1",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039088425110929655787068",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x021130479e51b266bd51a11e9cbf47b686a5c1c1",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564037132532388174554237921",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xa0f1c3ad83e07d97b5e7030e177718be175275ea",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115339776388732929035197660848497720713218148788040405053135374255716768065653",
+        "human": "115,339,776,388,732,929,969,452,835,348,637,592,930,709,360,630,743,187,849,216.00"
+      },
+      {
+        "owner": "0x1d9c4116e5784036dbd15bced8aff88970b4a598",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "9007199254672404156543120134943775",
+        "human": "9,007,199,254,672,405.00"
+      },
+      {
+        "owner": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+        "spender": "0x4701d4f6a1cdc6c99771d612429cf3a4540ec527",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "79228160076931017373228654174",
+        "human": "79,228,160,076.93"
+      },
+      {
+        "owner": "0x97b73b8eaa8662381383a67e0dbcab67f78337dd",
+        "spender": "0xb44446b0c8e56988c34f7ff73ae904982b5fdda5",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "79228142435412911834040301103",
+        "human": "79,228,142,435.41"
+      },
+      {
+        "owner": "0xa40672a7e8e659e868de0be06a60ffd23e549c66",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "39614080944828882756392976383",
+        "human": "39,614,080,944.83"
+      },
+      {
+        "owner": "0x2621b38e2b764ede29afa54db0df598068cd410c",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "39614080297849139613699397457",
+        "human": "39,614,080,297.85"
+      },
+      {
+        "owner": "0x2621b38e2b764ede29afa54db0df598068cd410c",
+        "spender": "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "39614080188045405572499181381",
+        "human": "39,614,080,188.05"
+      },
+      {
+        "owner": "0xc48eb850bb50dc67920e34f5ae5615258404aeaa",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "39614080086535275096613937395",
+        "human": "39,614,080,086.54"
+      },
+      {
+        "owner": "0xb32b84494df2b99cae50683a4273cce4a21429bf",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "5654580172916812372164504553",
+        "human": "5,654,580,172.92"
+      },
+      {
+        "owner": "0xa8a697f7fec0e99c1e6d82add6c80aafb07da60e",
+        "spender": "0xcd69123b3fbbfc666e1f6a501da27b564c00de54",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "95417000000000000000000000",
+        "human": "95,417,000.00"
+      },
+      {
+        "owner": "0x8389854e4a762ba312f60312477cfd08584facaf",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "62762606255376509411167960",
+        "human": "62,762,606.26"
+      },
+      {
+        "owner": "0x279b78bcbd36be75138719812f5a1854934f1069",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "62571483132472967696804625",
+        "human": "62,571,483.13"
+      },
+      {
+        "owner": "0x97659df96f404c15ccd806769075acc7fa2a490d",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "61188921252827224127060596",
+        "human": "61,188,921.25"
+      },
+      {
+        "owner": "0x6002c2f5daef733351b7c3382f678b8341c95924",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "61088205065053780846892772",
+        "human": "61,088,205.07"
+      },
+      {
+        "owner": "0xf85767d6dc933e0110702146aa592d3f980a1ca4",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "60690747187464171905779446",
+        "human": "60,690,747.19"
+      },
+      {
+        "owner": "0x72f7955feab66041c6cda8a27e4b9ab3cdf29465",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "60681269943615948335161895",
+        "human": "60,681,269.94"
+      },
+      {
+        "owner": "0x56c63d79250af8659b1feead504e829dae766cc8",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "58392536382073670000000000",
+        "human": "58,392,536.38"
+      },
+      {
+        "owner": "0xa767a793add58b795825eaac789d9ac23dfd5c13",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "55592017301200066411922080",
+        "human": "55,592,017.30"
+      },
+      {
+        "owner": "0xe31116ed246ed71a24c1c9ce377567ba99d5b401",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55392335674933739777362435",
+        "human": "55,392,335.67"
+      },
+      {
+        "owner": "0x4ef73628401c57d8f0a1f581e28c2c92fd039b36",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "55292426509440366820490225",
+        "human": "55,292,426.51"
+      },
+      {
+        "owner": "0xf65b51aed9dbf20058afe120e26a1cfaaa38b7e6",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207507929294911603434372",
+        "human": "55,207,507.93"
+      },
+      {
+        "owner": "0x64980d61bf0d4c8e52c54c9816791dc508f6b997",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207503917145240789572369",
+        "human": "55,207,503.92"
+      },
+      {
+        "owner": "0x8a22a4494ef4fb601ea41a249c8335456fbdbb36",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207457777421017317906229",
+        "human": "55,207,457.78"
+      },
+      {
+        "owner": "0x7f38554f8d9d55803de9c6504d0b77d0f466e64b",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207454166489322697683537",
+        "human": "55,207,454.17"
+      },
+      {
+        "owner": "0x72e06b51ba526c9ac63dd0457a7760b28fdf4246",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207453765274355616297337",
+        "human": "55,207,453.77"
+      },
+      {
+        "owner": "0x208f4808cd0dc5db7bf74ede4dc594c4bc82ba54",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207452762236937912831837",
+        "human": "55,207,452.76"
+      },
+      {
+        "owner": "0xebf6a45ee726d1170a777389d162d0e0791fb2ff",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207406622515723553418807",
+        "human": "55,207,406.62"
+      },
+      {
+        "owner": "0x9e3aea954d40df9cf3963790fe25768ad99c9fa0",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55207405619478305849953306",
+        "human": "55,207,405.62"
+      },
+      {
+        "owner": "0x758fdc0b308360659c88bfc347d06a3dd5d2c94f",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55107679348388672115464688",
+        "human": "55,107,679.35"
+      },
+      {
+        "owner": "0x7b4e24fc85a3a5071cdbe3e41cf4141dcb449d01",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55107208610464545145718344",
+        "human": "55,107,208.61"
+      },
+      {
+        "owner": "0x8b3c0a57bc85644b0be7a4f889642602cc2c34f4",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55106706201102539999694404",
+        "human": "55,106,706.20"
+      },
+      {
+        "owner": "0xc7544ed98ebd435672b9916c5217c5c515900e1a",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55106455742877972561278097",
+        "human": "55,106,455.74"
+      },
+      {
+        "owner": "0x64c81c3ca8c55677e87c8634b49818b7e5f70163",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "55077604692406275872339396",
+        "human": "55,077,604.69"
+      },
+      {
+        "owner": "0xc4f58fbcb8d764826e54e5e1c2dd3cefd946626b",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "50226884957371469836102591",
+        "human": "50,226,884.96"
+      },
+      {
+        "owner": "0xc4f58fbcb8d764826e54e5e1c2dd3cefd946626b",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "50226884554867110000000000",
+        "human": "50,226,884.55"
+      },
+      {
+        "owner": "0xb7e32f6899e665e407fc068cffed4267f955ede3",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226874054867110000000000",
+        "human": "50,226,874.05"
+      },
+      {
+        "owner": "0x36a65dc0e47ecfe85bbb03191e25654ceda44059",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226874054867110000000000",
+        "human": "50,226,874.05"
+      },
+      {
+        "owner": "0x90ea6703e0bfbdb9a6f80ae941a40c41ba4b6ec9",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226874054867110000000000",
+        "human": "50,226,874.05"
+      },
+      {
+        "owner": "0x5a8ecc2ebf0db3e4d205ffba946a9cfb1431c766",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226862473111786736992839",
+        "human": "50,226,862.47"
+      },
+      {
+        "owner": "0x8815f90ea7b72e1f084a5a9a62821eaeab68288b",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "50226860197245309148632158",
+        "human": "50,226,860.20"
+      },
+      {
+        "owner": "0xc4a7e02209543b958d1e5d2c1523922168933c4a",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226807456182970441377048",
+        "human": "50,226,807.46"
+      },
+      {
+        "owner": "0x8b3c0a57bc85644b0be7a4f889642602cc2c34f4",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226783272446089970829024",
+        "human": "50,226,783.27"
+      },
+      {
+        "owner": "0x7b4e24fc85a3a5071cdbe3e41cf4141dcb449d01",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "50226782979731091034623992",
+        "human": "50,226,782.98"
+      },
+      {
+        "owner": "0x2ec8d402f6bbd77cd2bc415b99c4d39004b507af",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "100873265328509961843308",
+        "human": "100,873.27"
+      },
+      {
+        "owner": "0x022f8876029fd6e0c1b1bb85c98463cd71c0a54e",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "100000000000000000000000",
+        "human": "100,000.00"
+      },
+      {
+        "owner": "0x727bb9155011a95ffff4e39f700a768836dd1214",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "99999999999999991611392",
+        "human": "100,000.00"
+      },
+      {
+        "owner": "0x5d5b0c3a1c0d30c40c4f7a8131601126ba7e6894",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "64941559898790311855470",
+        "human": "64,941.56"
+      },
+      {
+        "owner": "0x14b0fff65528eb447a2ad83ff6aadd7dce5ad7d0",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "49988898770586797232165",
+        "human": "49,988.90"
+      },
+      {
+        "owner": "0x914469a1b76f88a3b4b2cd779fc471965be8f319",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "49587302307706660149477",
+        "human": "49,587.30"
+      },
+      {
+        "owner": "0xe48f0e9e7313e908b2a63b4fc45ae9e8956b00e3",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "48452517440835910358444",
+        "human": "48,452.52"
+      },
+      {
+        "owner": "0xd01d3969acd4307e63837d0153fea0213a0322a7",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "39990034264803866203598",
+        "human": "39,990.03"
+      },
+      {
+        "owner": "0x914469a1b76f88a3b4b2cd779fc471965be8f319",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "35100697692293339850523",
+        "human": "35,100.70"
+      },
+      {
+        "owner": "0xca0c1d249c4b6de45b66f7a092d8353bbdd1d687",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "34506421361678358143607",
+        "human": "34,506.42"
+      },
+      {
+        "owner": "0x030bae26f2bcab9d392a297f6a896f2b450995ab",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "17352590211363087843365",
+        "human": "17,352.59"
+      },
+      {
+        "owner": "0x6b673fae290e3ab7ce114d040b51c88a17d054f3",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "17352590211363087843365",
+        "human": "17,352.59"
+      },
+      {
+        "owner": "0x22e49fed76e600b4d254f33ff95c758e2b6f64b3",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "17200000000000000000000",
+        "human": "17,200.00"
+      },
+      {
+        "owner": "0x9f6fee9e3e39ef9c58c0702f4aa4c6bec29fa014",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "13398646602481069248052",
+        "human": "13,398.65"
+      },
+      {
+        "owner": "0x2271efb2738cf671d35de7850d0328b6e1fbd67c",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "12200790807367806826492",
+        "human": "12,200.79"
+      },
+      {
+        "owner": "0xd7fc4ab828afc1bb4b217f337f1777ca856efd12",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "9990000000000000000000",
+        "human": "9,990.00"
+      },
+      {
+        "owner": "0x32adc8262d50f73cc0f9b2a306a276f3a722ad25",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "9894823808380862414092",
+        "human": "9,894.82"
+      },
+      {
+        "owner": "0x2e44ac8c9739e3613f5fd2b914cfba7847284a2e",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "9699255420328575021270",
+        "human": "9,699.26"
+      },
+      {
+        "owner": "0xa6d82079b30e432110611447af1be4efc200397c",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "9154481192259891806455",
+        "human": "9,154.48"
+      },
+      {
+        "owner": "0x022f8876029fd6e0c1b1bb85c98463cd71c0a54e",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "5511237206070993713750",
+        "human": "5,511.24"
+      },
+      {
+        "owner": "0x0372961a990a4a0bf1fc93c90e035afe4444a499",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "5006697692293339850523",
+        "human": "5,006.70"
+      },
+      {
+        "owner": "0xad6fe40a0655a70a499ba1cb111c3bdceae56ecb",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "4014168152926792329943",
+        "human": "4,014.17"
+      },
+      {
+        "owner": "0xba9bb9cb8a26477c189cef929a2ad5f3d23e876a",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "2999032870959081572822",
+        "human": "2,999.03"
+      },
+      {
+        "owner": "0x00a7c620f719c98ef763bde6e6bf56f38ccf8888",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "2922356805642416792815",
+        "human": "2,922.36"
+      },
+      {
+        "owner": "0xf23d552a1ed74f0d4485c989ee649e35c5d37400",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "2039619547015226956895",
+        "human": "2,039.62"
+      },
+      {
+        "owner": "0xa8cc7525151d91bd0230e2cbaa7d52cb94272b25",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "2007085133870259091101",
+        "human": "2,007.09"
+      },
+      {
+        "owner": "0x708d67244898b3bf7283b4a496f22c6e88f0b1a9",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1992458310260900779306",
+        "human": "1,992.46"
+      },
+      {
+        "owner": "0xd27c5f0434a2e98bbd751d0912623a77c133b29f",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1986220000000000000000",
+        "human": "1,986.22"
+      },
+      {
+        "owner": "0x3fe304fcdb058c7c4558bc4c26fc0c058ba24392",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1820193654663979862138",
+        "human": "1,820.19"
+      },
+      {
+        "owner": "0x2451871fc2c2449afaef872af2c2ecaa30c92098",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1775500000000000000000",
+        "human": "1,775.50"
+      },
+      {
+        "owner": "0x8b3c0efc768acfafe55345407fab2f11c0e38326",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1416564722950509308155",
+        "human": "1,416.56"
+      },
+      {
+        "owner": "0x698d4392556edbde3e0d02bcf953f0151222287f",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1224278173706437161778",
+        "human": "1,224.28"
+      },
+      {
+        "owner": "0xcf0a76f6209b8d81f63d093b79566f8b04688e7c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1220870212989795932341",
+        "human": "1,220.87"
+      },
+      {
+        "owner": "0x9f2471bddb47bf349cb0a13b791b892d37babf10",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1100000000000000000000",
+        "human": "1,100.00"
+      },
+      {
+        "owner": "0xe279e651beef99e931e033919b8635c167f884b6",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1003630954902710695106",
+        "human": "1,003.63"
+      },
+      {
+        "owner": "0x907e660c6f9e7043f902933e79aa4bd986f6282a",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1002745332505213060078",
+        "human": "1,002.75"
+      },
+      {
+        "owner": "0x2a2c23dfbcc8faba8c1520efa84c1a682e284edb",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1002487861169080548524",
+        "human": "1,002.49"
+      },
+      {
+        "owner": "0xfa42f81e66cd9c6c01c0bf47cbab4db8182087c8",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1002478228763723075991",
+        "human": "1,002.48"
+      },
+      {
+        "owner": "0x6a1a1e7a81cc3f9ecfd12406ecff2c82c49df6b6",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "997000000000000000000",
+        "human": "997.00"
+      },
+      {
+        "owner": "0xebd5f0763d46a9e9f9c82404b6ad3ee0788fd662",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "985481253980977577021",
+        "human": "985.48"
+      },
+      {
+        "owner": "0x9f730b99d7fadceea8fb965946fd6d484bb7e8b6",
+        "spender": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "502596398601905371104",
+        "human": "502.60"
+      },
+      {
+        "owner": "0xe961daf44d8a0001862585375c3782f7f05658ce",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "388682999122161066515",
+        "human": "388.68"
+      },
+      {
+        "owner": "0x19743939795e7452150da50832a96d4075c8715f",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "294399356017833073341",
+        "human": "294.40"
+      },
+      {
+        "owner": "0x90a31cb64a357c4a8250e716c55ffeef6b8ec563",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "208006715404533976328",
+        "human": "208.01"
+      },
+      {
+        "owner": "0x5e659617c245abdc57e5082ce1036b333a72159d",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "196362392574980342809",
+        "human": "196.36"
+      },
+      {
+        "owner": "0xc22e97801ed1aa3cfbbb40b251773d8917249a82",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1000000000000000000",
+        "human": "1.00"
+      },
+      {
+        "owner": "0x7fa2be1e98ccc4484e3795f5e4f76009b0f64724",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "924529589208509535",
+        "human": "0.92"
+      },
+      {
+        "owner": "0x2f2848c70097f23304b3772bf9ff4e86947032b9",
+        "spender": "0xcd69123b3fbbfc666e1f6a501da27b564c00de54",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "306571113399996082",
+        "human": "0.31"
+      },
+      {
+        "owner": "0xfa0dec975ff67eec1b618d1212c1da4dc7799a54",
+        "spender": "0x50c4e75a512f2a14a7b304787adf79c4531a5909",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "18842720237586572",
+        "human": "0.02"
+      },
+      {
+        "owner": "0x74eba29cf5185e30a9395fd1a76dc314cf7e68ef",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "931322793483",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x8704ae95bd94aec74751acee887aefeafc854939",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "704824747584",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x40bcc098d6df67189fe40dbacb59c0b46843ad16",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "649342522910",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x5c8f2dcc08f1e254ab2adfb509ac8e32a2878ee9",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "478542405492",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x371dcb77311d0a6e2d7a47afc9279295ab526103",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "442550297316",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x480a43f06b821199506ec38f1fcdcf1aef066062",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "253188684333",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x5798f534e39907dcff65cb5409c58782e0934783",
+        "spender": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "169750356422",
+        "human": "0.00"
+      },
+      {
+        "owner": "0x568ddeac4ca7ac5b8b8d67caefbf5bd5b033dcca",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "54876014322",
+        "human": "0.00"
+      }
+    ],
+    "by_spender": {
+      "0x280839980a7ed0d7717f64125fe241012e5f5815": {
+        "kind": "contract",
+        "name": "ERC1967Proxy",
+        "owners": 21
+      },
+      "0x888888888889758f76e7103c6cbf23abbf58f946": {
+        "kind": "contract",
+        "name": "PendleRouterV4",
+        "owners": 39
+      },
+      "0x43a437cf73187303ec024b61ddf98d27448b9722": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 1
+      },
+      "0xa09482f2f6cb5f2177b05144bc276d06b8b818eb": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 2
+      },
+      "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae": {
+        "kind": "contract",
+        "name": "LiFiDiamond",
+        "owners": 5
+      },
+      "0x685527c551cc40ce1f1c9818cd8683307076e4ed": {
+        "kind": "contract",
+        "name": "FeeForwarder",
+        "owners": 1
+      },
+      "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f": {
+        "kind": "contract",
+        "name": "TokenApprove",
+        "owners": 98
+      },
+      "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": {
+        "kind": "contract",
+        "name": "Morpho",
+        "owners": 1
+      },
+      "0xac4c6e212a361c968f1725b4d055b47e63f80b75": {
+        "kind": "contract",
+        "name": "RedSnwapper",
+        "owners": 1
+      },
+      "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 2
+      },
+      "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb": {
+        "kind": "contract",
+        "name": "CurveStableSwapNG",
+        "owners": 7
+      },
+      "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 25
+      },
+      "0xb723a224c9acf3891b20437b4d55dd45600f5fa3": {
+        "kind": "contract",
+        "name": "CurveStableSwapNG",
+        "owners": 67
+      },
+      "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110": {
+        "kind": "contract",
+        "name": "GPv2VaultRelayer",
+        "owners": 2
+      },
+      "0x000000000022d473030f116ddee9f6b43ac78ba3": {
+        "kind": "contract",
+        "name": "Permit2",
+        "owners": 30
+      },
+      "0xe69b860fb5f12552b9c7675966ef9522fb734232": {
+        "kind": "contract",
+        "name": "",
+        "owners": 1
+      },
+      "0x20f6ee51340adeed01a59b0e65cb3703f3dc860c": {
+        "kind": "contract",
+        "name": "DexAggregator",
+        "owners": 1
+      },
+      "0xd1d954bc94c843815ec7b8119f2de00af27fa6ff": {
+        "kind": "contract",
+        "name": "CurveStableSwapNG",
+        "owners": 28
+      },
+      "0x6a000f20005980200259b80c5102003040001068": {
+        "kind": "contract",
+        "name": "AugustusV6",
+        "owners": 1
+      },
+      "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e": {
+        "kind": "contract",
+        "name": "CurveRouter v1.2",
+        "owners": 10
+      },
+      "0x56c526b0159a258887e0d79ec3a80dfb940d0cd7": {
+        "kind": "contract",
+        "name": "CurveDeposit&amp;StakeZap",
+        "owners": 2
+      },
+      "0xa929c559e5e6537359680f39cb4e3708e1a14dd1": {
+        "kind": "contract",
+        "name": "AggregatorGuard",
+        "owners": 2
+      },
+      "0x0000000000001ff3684f28c67538d4d072c22734": {
+        "kind": "contract",
+        "name": "AllowanceHolder",
+        "owners": 8
+      },
+      "0x6131b5fae19ea4f9d964eac0408e4408b66337b5": {
+        "kind": "contract",
+        "name": "MetaAggregationRouterV2",
+        "owners": 5
+      },
+      "0x00000000003ae1c51aad751c3ecc931edad7009e": {
+        "kind": "contract",
+        "name": "",
+        "owners": 1
+      },
+      "0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973": {
+        "kind": "contract",
+        "name": "",
+        "owners": 2
+      },
+      "0x111111125421ca6dc452d289314280a0f8842a65": {
+        "kind": "contract",
+        "name": "AggregationRouterV6",
+        "owners": 2
+      },
+      "0x337685fdab40d39bd02028545a4ffa7d287cc3e2": {
+        "kind": "contract",
+        "name": "MayanForwarder2",
+        "owners": 1
+      },
+      "0xf75584ef6673ad213a685a1b58cc0330b8ea22cf": {
+        "kind": "contract",
+        "name": "EnsoRouter",
+        "owners": 2
+      },
+      "0xccc88a9d1b4ed6b0eaba998850414b24f1c315be": {
+        "kind": "contract",
+        "name": "RelayApprovalProxyV3",
+        "owners": 1
+      },
+      "0x4701d4f6a1cdc6c99771d612429cf3a4540ec527": {
+        "kind": "contract",
+        "name": "",
+        "owners": 1
+      },
+      "0xb44446b0c8e56988c34f7ff73ae904982b5fdda5": {
+        "kind": "contract",
+        "name": "",
+        "owners": 1
+      },
+      "0xcd69123b3fbbfc666e1f6a501da27b564c00de54": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 2
+      },
+      "0x50c4e75a512f2a14a7b304787adf79c4531a5909": {
+        "kind": "contract",
+        "name": "AllowanceHolder",
+        "owners": 1
+      }
+    }
+  },
+  "strUSD": {
+    "large_live_approvals": [
+      {
+        "owner": "0x2ed473f528e5b320f850d17adfe0e558f0298aa9",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender": "0x2d3dabae14732cd9a53325a008aee4af59b193a6",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender": "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x89c6340b1a1f4b25d36cd8b063d49045caf3f818",
+        "spender": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender_kind": "contract",
+        "spender_name": "LiFiDiamond",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x685527c551cc40ce1f1c9818cd8683307076e4ed",
+        "spender_kind": "contract",
+        "spender_name": "FeeForwarder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4a6c312ec70e8747a587ee860a0353cd42be0ae0",
+        "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+        "spender_kind": "contract",
+        "spender_name": "Morpho",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x20f6ee51340adeed01a59b0e65cb3703f3dc860c",
+        "spender_kind": "contract",
+        "spender_name": "DexAggregator",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x6a000f20005980200259b80c5102003040001068",
+        "spender_kind": "contract",
+        "spender_name": "AugustusV6",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6a000f20005980200259b80c5102003040001068",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc301968827f4cd56622df646878e08941cb39e91",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xed581504abd4e943897a03d74fa8167cf0203fe5",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x83a5c7f2e2910c30e0da46e6c37c88ab477f876a",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x006d0e0d006109f0020f3050000a713780b7b000",
+        "spender": "0x16c6521dff6bab339122a0fe25a9116693265353",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.1",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16c6521dff6bab339122a0fe25a9116693265353",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x66c0d9152209b51977047b9dc3b0b5bf2339b67c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender": "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x3c863668a5b107429faf177dfba17408f013a972",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16e40cbf5c1bb4aab07f47f59d0a58461f88ed74",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7314adb0d899ec4dad14b07c1d065361490ce9fa",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x52ec89c04b0709d8a0be9584c5bb63bfe96f83a2",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x4095f064b8d3c3548a3bebfd0bbfd04750e30077",
+        "spender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+        "spender_kind": "contract",
+        "spender_name": "Morpho",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xddf0691f08b26a3e12d84bec33d7fe0ccf05291e",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x401e4211414d8286212d9c0bc77f5f54b15972c7",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x16e40cbf5c1bb4aab07f47f59d0a58461f88ed74",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x30544e00cf296b34a9ee59e5540ae2f9cccd55dd",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5a8ecc2ebf0db3e4d205ffba946a9cfb1431c766",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xc0fc3ddfec95ca45a0d2393f518d3ea1ccf44f8b",
+        "spender": "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110",
+        "spender_kind": "contract",
+        "spender_name": "GPv2VaultRelayer",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x2b1b5996489f6c407d4a8e5113fbe8565f48ed8d",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x00000000bd77f6e331c01e5ca4d13ac8f31f0020",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x14b0fff65528eb447a2ad83ff6aadd7dce5ad7d0",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1d9c4116e5784036dbd15bced8aff88970b4a598",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x54ad556bd3ae61b43b9173f1adf855fa027ff59e",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+        "spender": "0xac4c6e212a361c968f1725b4d055b47e63f80b75",
+        "spender_kind": "contract",
+        "spender_name": "RedSnwapper",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x21bf8e0b787e07d9255c7425d3b2e491ac2a345e",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd4f480965d2347d421f1bec7f545682e5ec2151d",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x637bb85f830cfae4b5f1ae83919cca896c1fb6cc",
+        "spender": "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f",
+        "spender_kind": "contract",
+        "spender_name": "TokenApprove",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x006d0e0d006109f0020f3050000a713780b7b000",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5d5d829cc94cbd6e605976c03c4e04903c75978b",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5288e611dd1294aaa5d0ec04d713a0e0d077ba7f",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x952597306987a54b20d70d629cf8b564108aa167",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x509ba85951da72554f3a96f836def5638544447e",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xd3b2f950dd678c76d8ba9dac1e2436f995039974",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5e55ef642fdad9c95fc4f9a8922532b6204e9f01",
+        "spender": "0xbb8a7852aecd790ddd33a8ef6585a3e2147b6796",
+        "spender_kind": "contract",
+        "spender_name": "ERC1967Proxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb6060d86c33e2b6d230bfb305fb627e70a90e64b",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x6b28fb12ee41baa9d1df16971de53adde6d1be5b",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x32c802780396169b10cbecdcc52edd97ce8f4dee",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x53e0181432e2e0908c9f3ee09c6b9b26e452438a",
+        "spender": "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e",
+        "spender_kind": "contract",
+        "spender_name": "CurveRouter v1.2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x90ea6703e0bfbdb9a6f80ae941a40c41ba4b6ec9",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb67f2c495f0430a23a13fef8e27f5946afc2f9af",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xe4a5b241f97a328e36556e05d28a95c02a57214a",
+        "spender": "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb",
+        "spender_kind": "contract",
+        "spender_name": "CurveStableSwapNG",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x60cc89be68db53b111ecf45ac85ae91040ce77d2",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x52b335fd4d229c4b4ffa6190526e4b5fb8e3fb09",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x7b940cc6e58b5a6faf537a04ab53e9c06ff82746",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x21bf8e0b787e07d9255c7425d3b2e491ac2a345e",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x21bf8e0b787e07d9255c7425d3b2e491ac2a345e",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0xb32b84494df2b99cae50683a4273cce4a21429bf",
+        "spender": "0x0000000000001ff3684f28c67538d4d072c22734",
+        "spender_kind": "contract",
+        "spender_name": "AllowanceHolder",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x5490ac53d80846da88cb15fd20025cbba3ce3557",
+        "spender": "0x547a130322ac8a9874e6da7621299021cd08ee04",
+        "spender_kind": "contract",
+        "spender_name": "SafeProxy",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x32c802780396169b10cbecdcc52edd97ce8f4dee",
+        "spender": "0xee030ec6f4307411607e55acd08e628ae6655b86",
+        "spender_kind": "contract",
+        "spender_name": "ButterRouterV3",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x14b0fff65528eb447a2ad83ff6aadd7dce5ad7d0",
+        "spender": "0xcab2fa2eeab7065b45cbcf6e3936dde2506b4f6c",
+        "spender_kind": "contract",
+        "spender_name": "DSLOProtocol",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x0889e9327b98d7d1be3c301a4585ff3330502c9a",
+        "spender": "0xf75584ef6673ad213a685a1b58cc0330b8ea22cf",
+        "spender_kind": "contract",
+        "spender_name": "EnsoRouter",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x985df3a26145ec86f28b3c055453abf8d822e880",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x9e30a240989ef83db9b31beab400e26213a6f3cc",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8d79047775d8d5991f474248821d147e3e1f68f5",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+        "human": "UNLIMITED"
+      },
+      {
+        "owner": "0x8e8ecb271fdc895ae612c8665cf248291c290610",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684832616240500707585438853",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x171899c84b75b320679ca782f70143ac8fdd2018",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684831725727243873626321440",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x74068e50753cb1e30937535181f0361b9ec7dbbb",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684827755258517543943528995",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x807ebd0d475249bd93f20eac7b9e2b5590ca5579",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684822907841371487260875505",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x022f8876029fd6e0c1b1bb85c98463cd71c0a54e",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684818392985217003786301667",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x2271efb2738cf671d35de7850d0328b6e1fbd67c",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684810950642790924700738230",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0xb32b84494df2b99cae50683a4273cce4a21429bf",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684780783273710647730783574",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x5cec8bc00b554b13b10c1dadf96cca7412ff12be",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684767861489889051690055430",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x6cc38cd9741cdcdcd6ffc05b527779596d140e29",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684686275626372921877186026",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684635387046600292297182948",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x51cd245699780ad2be18fdf254d6c519adf971a6",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203684596370422193614386737582",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0xaa34d20be3f9623ccf5bff53ef4dfa765c3f5dd5",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203683987656061771418154128819",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0xb47c72be8a2968dec42d3b9d8c6f464224605bfd",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1461501637330902918203683624662164128103818135117",
+        "human": "1,461,501,637,330,903,022,763,054,727,168.00"
+      },
+      {
+        "owner": "0x97b73b8eaa8662381383a67e0dbcab67f78337dd",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "79228158940235489853543950335",
+        "human": "79,228,158,940.24"
+      },
+      {
+        "owner": "0x97b73b8eaa8662381383a67e0dbcab67f78337dd",
+        "spender": "0x6131b5fae19ea4f9d964eac0408e4408b66337b5",
+        "spender_kind": "contract",
+        "spender_name": "MetaAggregationRouterV2",
+        "allowance_live": "79228158503051272403543950335",
+        "human": "79,228,158,503.05"
+      },
+      {
+        "owner": "0xb277e08e37306a613ac5341d59047caf8aab8984",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "44547173658070090000000000",
+        "human": "44,547,173.66"
+      },
+      {
+        "owner": "0xa767a793add58b795825eaac789d9ac23dfd5c13",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "44425396023508102882369618",
+        "human": "44,425,396.02"
+      },
+      {
+        "owner": "0x97659df96f404c15ccd806769075acc7fa2a490d",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "43005783687589684080810851",
+        "human": "43,005,783.69"
+      },
+      {
+        "owner": "0x6002c2f5daef733351b7c3382f678b8341c95924",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "42997921709704042998275523",
+        "human": "42,997,921.71"
+      },
+      {
+        "owner": "0x72f7955feab66041c6cda8a27e4b9ab3cdf29465",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "42648953131147758765534926",
+        "human": "42,648,953.13"
+      },
+      {
+        "owner": "0x6cf86d2b4ea69810acc8ce19b05ccca28104e4e7",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "42158606081055147124905383",
+        "human": "42,158,606.08"
+      },
+      {
+        "owner": "0xf85767d6dc933e0110702146aa592d3f980a1ca4",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "42158539036340060764368591",
+        "human": "42,158,539.04"
+      },
+      {
+        "owner": "0x582d78398962d0a2e582c477c667c93752752e1c",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "36222007865269545390994584",
+        "human": "36,222,007.87"
+      },
+      {
+        "owner": "0x2451871fc2c2449afaef872af2c2ecaa30c92098",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "32783460149407674000000000",
+        "human": "32,783,460.15"
+      },
+      {
+        "owner": "0xc4f58fbcb8d764826e54e5e1c2dd3cefd946626b",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "31789809597937515448044052",
+        "human": "31,789,809.60"
+      },
+      {
+        "owner": "0x8815f90ea7b72e1f084a5a9a62821eaeab68288b",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "31787999236629953112266746",
+        "human": "31,787,999.24"
+      },
+      {
+        "owner": "0x727bb9155011a95ffff4e39f700a768836dd1214",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "99999999999999991611392",
+        "human": "100,000.00"
+      },
+      {
+        "owner": "0x914469a1b76f88a3b4b2cd779fc471965be8f319",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "49357000718225619641618",
+        "human": "49,357.00"
+      },
+      {
+        "owner": "0x4cad79c581db34c4621ea5aa6ad7b70a79834181",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "27335847953160908674316",
+        "human": "27,335.85"
+      },
+      {
+        "owner": "0xca0c1d249c4b6de45b66f7a092d8353bbdd1d687",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "24638857982736028599747",
+        "human": "24,638.86"
+      },
+      {
+        "owner": "0x1b12d8a013b402c32d1e12574f6707d3259b9f99",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "19790102842439370513625",
+        "human": "19,790.10"
+      },
+      {
+        "owner": "0x9f2471bddb47bf349cb0a13b791b892d37babf10",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "9998706452372197294071",
+        "human": "9,998.71"
+      },
+      {
+        "owner": "0xa3e6ee2a019f1a9dd1c4de3b44de6f738caf0ee4",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "7469386114300610079526",
+        "human": "7,469.39"
+      },
+      {
+        "owner": "0x914469a1b76f88a3b4b2cd779fc471965be8f319",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "3900938482054787775513",
+        "human": "3,900.94"
+      },
+      {
+        "owner": "0x97b73b8eaa8662381383a67e0dbcab67f78337dd",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "2500000000000000000000",
+        "human": "2,500.00"
+      },
+      {
+        "owner": "0x3e516b6d229bf935f1b6bf4a0c2531ddab48cf1b",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "2092485829135218927289",
+        "human": "2,092.49"
+      },
+      {
+        "owner": "0x871af56097d3a74cec6540e1e7e93bb57a162486",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "2000000000000000000000",
+        "human": "2,000.00"
+      },
+      {
+        "owner": "0xa8cc7525151d91bd0230e2cbaa7d52cb94272b25",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1989000000000000000000",
+        "human": "1,989.00"
+      },
+      {
+        "owner": "0xa23fcb8d68bec123b299085f416cec8655d1bcc2",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "1726117467822152062244",
+        "human": "1,726.12"
+      },
+      {
+        "owner": "0xdbf049b470e7cdb1bfc19d9ca15b1c8c1128aa20",
+        "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "spender_kind": "contract",
+        "spender_name": "Permit2",
+        "allowance_live": "1433890638454499145516",
+        "human": "1,433.89"
+      },
+      {
+        "owner": "0x7c4eef71fb17f50d2d8e17bc465b247584431b76",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "1000000000000000000000",
+        "human": "1,000.00"
+      },
+      {
+        "owner": "0xdf94c885df942f6b639600c48e3af23b732872b0",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "928367329204616259924",
+        "human": "928.37"
+      },
+      {
+        "owner": "0x9df50ad6ff415265390f0602b5e43fd2c8f2279e",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "629529759984427944631",
+        "human": "629.53"
+      },
+      {
+        "owner": "0x2451871fc2c2449afaef872af2c2ecaa30c92098",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "569150000000000000000",
+        "human": "569.15"
+      },
+      {
+        "owner": "0x3b7f435652175d952a687c82cf18ccaf0f0ef67c",
+        "spender": "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321",
+        "spender_kind": "contract",
+        "spender_name": "TransparentUpgradeableProxy",
+        "allowance_live": "155276076934254715560",
+        "human": "155.28"
+      },
+      {
+        "owner": "0x450ccab041e676c1632bff1b416b9dd0d1f15aa5",
+        "spender": "0x373cde59212d632d989ec96d2badcb482db48d6a",
+        "spender_kind": "contract",
+        "spender_name": "",
+        "allowance_live": "44664105435458623",
+        "human": "0.04"
+      },
+      {
+        "owner": "0x9db87d302d3442ef6108510aa08f276a82724633",
+        "spender": "0x888888888889758f76e7103c6cbf23abbf58f946",
+        "spender_kind": "contract",
+        "spender_name": "PendleRouterV4",
+        "allowance_live": "929763228817437",
+        "human": "0.00"
+      }
+    ],
+    "by_spender": {
+      "0x888888888889758f76e7103c6cbf23abbf58f946": {
+        "kind": "contract",
+        "name": "PendleRouterV4",
+        "owners": 34
+      },
+      "0x2d3dabae14732cd9a53325a008aee4af59b193a6": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 1
+      },
+      "0x7e8a16e87fa6b0f2e657db47f3dbfe2e981ef211": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 2
+      },
+      "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae": {
+        "kind": "contract",
+        "name": "LiFiDiamond",
+        "owners": 1
+      },
+      "0x685527c551cc40ce1f1c9818cd8683307076e4ed": {
+        "kind": "contract",
+        "name": "FeeForwarder",
+        "owners": 1
+      },
+      "0x40aa958dd87fc8305b97f2ba922cddca374bcd7f": {
+        "kind": "contract",
+        "name": "TokenApprove",
+        "owners": 3
+      },
+      "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": {
+        "kind": "contract",
+        "name": "Morpho",
+        "owners": 2
+      },
+      "0x20f6ee51340adeed01a59b0e65cb3703f3dc860c": {
+        "kind": "contract",
+        "name": "DexAggregator",
+        "owners": 1
+      },
+      "0x25a637c80ad90177d0b3ff28aa2d3f74f7165ccb": {
+        "kind": "contract",
+        "name": "CurveStableSwapNG",
+        "owners": 10
+      },
+      "0x6a000f20005980200259b80c5102003040001068": {
+        "kind": "contract",
+        "name": "AugustusV6",
+        "owners": 1
+      },
+      "0x000000000022d473030f116ddee9f6b43ac78ba3": {
+        "kind": "contract",
+        "name": "Permit2",
+        "owners": 29
+      },
+      "0x45312ea0eff7e09c83cbe249fa1d7598c4c8cd4e": {
+        "kind": "contract",
+        "name": "CurveRouter v1.2",
+        "owners": 2
+      },
+      "0x16c6521dff6bab339122a0fe25a9116693265353": {
+        "kind": "contract",
+        "name": "CurveRouter v1.1",
+        "owners": 1
+      },
+      "0x6131b5fae19ea4f9d964eac0408e4408b66337b5": {
+        "kind": "contract",
+        "name": "MetaAggregationRouterV2",
+        "owners": 5
+      },
+      "0x000000000000c9b3e2c3ec88b1b4c0cd853f4321": {
+        "kind": "contract",
+        "name": "TransparentUpgradeableProxy",
+        "owners": 17
+      },
+      "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110": {
+        "kind": "contract",
+        "name": "GPv2VaultRelayer",
+        "owners": 1
+      },
+      "0xac4c6e212a361c968f1725b4d055b47e63f80b75": {
+        "kind": "contract",
+        "name": "RedSnwapper",
+        "owners": 1
+      },
+      "0xbb8a7852aecd790ddd33a8ef6585a3e2147b6796": {
+        "kind": "contract",
+        "name": "ERC1967Proxy",
+        "owners": 1
+      },
+      "0x0000000000001ff3684f28c67538d4d072c22734": {
+        "kind": "contract",
+        "name": "AllowanceHolder",
+        "owners": 1
+      },
+      "0x547a130322ac8a9874e6da7621299021cd08ee04": {
+        "kind": "contract",
+        "name": "SafeProxy",
+        "owners": 1
+      },
+      "0xee030ec6f4307411607e55acd08e628ae6655b86": {
+        "kind": "contract",
+        "name": "ButterRouterV3",
+        "owners": 1
+      },
+      "0xcab2fa2eeab7065b45cbcf6e3936dde2506b4f6c": {
+        "kind": "contract",
+        "name": "DSLOProtocol",
+        "owners": 1
+      },
+      "0xf75584ef6673ad213a685a1b58cc0330b8ea22cf": {
+        "kind": "contract",
+        "name": "EnsoRouter",
+        "owners": 1
+      },
+      "0x373cde59212d632d989ec96d2badcb482db48d6a": {
+        "kind": "contract",
+        "name": "",
+        "owners": 1
+      }
+    }
+  }
+}

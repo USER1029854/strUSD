@@ -1,0 +1,66 @@
+{
+  "address": "0xf7c0d8853e69dcd37ee7599c6280d2632f3360b4",
+  "ContractName": "TrUsdSilo",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000280839980a7ed0d7717f64125fe241012e5f5815000000000000000000000000d0580192e98ea6ceb9c7b6191ed2e27560911697",
+  "verified": true,
+  "files": [
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC1363.sol",
+      "bytes": 4454
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC165.sol",
+      "bytes": 193
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC20.sol",
+      "bytes": 182
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "bytes": 2781
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "bytes": 10075
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "bytes": 871
+    },
+    {
+      "path": "contracts/core/TrUsdSilo.sol",
+      "bytes": 1452
+    },
+    {
+      "path": "contracts/interfaces/ITrUsdSiloDefinitions.sol",
+      "bytes": 266
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    }
+  }
+}

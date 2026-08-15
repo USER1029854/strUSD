@@ -1,0 +1,19 @@
+{
+  "address": "0xb723a224c9acf3891b20437b4d55dd45600f5fa3",
+  "ContractName": "CurveStableSwapNG",
+  "CompilerVersion": "vyper:0.3.10",
+  "OptimizationUsed": "1",
+  "Runs": "1",
+  "EVMVersion": "Default",
+  "LicenseType": "None",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "verified": true,
+  "files": [
+    {
+      "path": "CurveStableSwapNG.sol",
+      "bytes": 63899
+    }
+  ]
+}

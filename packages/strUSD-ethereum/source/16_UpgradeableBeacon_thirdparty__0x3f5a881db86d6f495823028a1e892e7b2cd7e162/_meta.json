@@ -1,0 +1,73 @@
+{
+  "address": "0x3f5a881db86d6f495823028a1e892e7b2cd7e162",
+  "ContractName": "UpgradeableBeacon",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x44b80fb32ae735d9491be7011a9850072d61fad9",
+  "ConstructorArguments": "",
+  "verified": true,
+  "files": [
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/UpgradeableBeacon.sol",
+      "bytes": 2219
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+      "bytes": 472
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+      "bytes": 3102
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+      "bytes": 963
+    }
+  ],
+  "settings": {
+    "remappings": [
+      "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@wormhole/sdk/=lib/wormhole-solidity-sdk/src/",
+      "@enso-weiroll/=lib/enso-weiroll/contracts/",
+      "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+      "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+      "ds-test/=lib/wormhole-solidity-sdk/lib/forge-std/lib/ds-test/src/",
+      "enso-weiroll/=lib/enso-weiroll/contracts/",
+      "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "openzeppelin-contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/",
+      "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+      "wormhole-solidity-sdk/=lib/wormhole-solidity-sdk/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "ipfs",
+      "appendCBOR": true
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "cancun",
+    "viaIR": false
+  }
+}

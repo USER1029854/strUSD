@@ -1,0 +1,82 @@
+{
+  "address": "0xa0c49ffa4b7941830235cde974d9b2a8420cd375",
+  "ContractName": "StakingRewardsDistributor",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000280839980a7ed0d7717f64125fe241012e5f5815000000000000000000000000d0580192e98ea6ceb9c7b6191ed2e275609116970000000000000000000000000c6bbfd2d5666d44bf28580edeec0263692c8316000000000000000000000000a2adcd948dcfb8af6db60c43c1c1b841e6d7f006",
+  "verified": true,
+  "files": [
+    {
+      "path": "@openzeppelin/contracts/access/Ownable.sol",
+      "bytes": 3102
+    },
+    {
+      "path": "@openzeppelin/contracts/access/Ownable2Step.sol",
+      "bytes": 2476
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC1363.sol",
+      "bytes": 4454
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC165.sol",
+      "bytes": 193
+    },
+    {
+      "path": "@openzeppelin/contracts/interfaces/IERC20.sol",
+      "bytes": 182
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/IERC20.sol",
+      "bytes": 2781
+    },
+    {
+      "path": "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+      "bytes": 10075
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/Context.sol",
+      "bytes": 963
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+      "bytes": 871
+    },
+    {
+      "path": "@openzeppelin/contracts/utils/ReentrancyGuard.sol",
+      "bytes": 3384
+    },
+    {
+      "path": "contracts/core/StakingRewardsDistributor.sol",
+      "bytes": 7544
+    },
+    {
+      "path": "contracts/interfaces/IStakedTrUSD.sol",
+      "bytes": 2543
+    }
+  ],
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "cancun",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    }
+  }
+}

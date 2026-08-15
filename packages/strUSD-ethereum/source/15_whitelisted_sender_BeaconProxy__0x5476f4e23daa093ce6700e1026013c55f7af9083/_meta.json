@@ -1,0 +1,101 @@
+{
+  "address": "0x5476f4e23daa093ce6700e1026013c55f7af9083",
+  "ContractName": "BeaconProxy",
+  "CompilerVersion": "v0.8.28+commit.7893614a",
+  "OptimizationUsed": "1",
+  "Runs": "150",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x44b80fb32ae735d9491be7011a9850072d61fad9",
+  "ConstructorArguments": "0000000000000000000000003f5a881db86d6f495823028a1e892e7b2cd7e16200000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000124802245680000000000000000000000000000000000000000000000000000000000002a300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002a300000000000000000000000000000000000000000000000000000000000000012c00000000000000000000000000000000000000000000000000000000000001f400000000000000000000000000000000000000000000000000000000000000c8000000000000000000000000000000000000000000000000000000000000003c000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb48000000000000000000000000fa097420f0e2c72456b361a1ed85172b9ccd8c3800000000000000000000000000000000000000000000000000000000",
+  "verified": true,
+  "files": [
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/BeaconProxy.sol",
+      "bytes": 2311
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/IBeacon.sol",
+      "bytes": 473
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/Proxy.sol",
+      "bytes": 2697
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Utils.sol",
+      "bytes": 6238
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/interfaces/IERC1967.sol",
+      "bytes": 637
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+      "bytes": 6803
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol",
+      "bytes": 4182
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/Errors.sol",
+      "bytes": 896
+    },
+    {
+      "path": "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/utils/LowLevelCall.sol",
+      "bytes": 5505
+    }
+  ],
+  "settings": {
+    "remappings": [
+      "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+      "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@wormhole/sdk/=lib/wormhole-solidity-sdk/src/",
+      "@enso-weiroll/=lib/enso-weiroll/contracts/",
+      "@layerzerolabs/oft-evm/=lib/devtools/packages/oft-evm/",
+      "@layerzerolabs/oapp-evm/=lib/devtools/packages/oapp-evm/",
+      "@layerzerolabs/test-evm/=lib/devtools/packages/test-devtools-evm-foundry/",
+      "@layerzerolabs/lz-evm-protocol-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/protocol/",
+      "@layerzerolabs/lz-evm-oapp-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/oapp/",
+      "@layerzerolabs/lz-evm-messagelib-v2/=lib/LayerZero-v2/packages/layerzero-v2/evm/messagelib/",
+      "IERC20/=lib/wormhole-solidity-sdk/src/interfaces/token/",
+      "LayerZero-v2/=lib/LayerZero-v2/",
+      "SafeERC20/=lib/wormhole-solidity-sdk/src/libraries/",
+      "devtools/=lib/devtools/packages/toolbox-foundry/src/",
+      "ds-test/=lib/wormhole-solidity-sdk/lib/forge-std/lib/ds-test/src/",
+      "enso-weiroll/=lib/enso-weiroll/contracts/",
+      "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "forge-std/=lib/forge-std/src/",
+      "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      "openzeppelin-contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/",
+      "wormhole-sdk/=lib/wormhole-solidity-sdk/src/",
+      "wormhole-solidity-sdk/=lib/wormhole-solidity-sdk/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 150
+    },
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "ipfs",
+      "appendCBOR": true
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "evm.bytecode",
+          "evm.deployedBytecode",
+          "devdoc",
+          "userdoc",
+          "metadata",
+          "abi"
+        ]
+      }
+    },
+    "evmVersion": "cancun",
+    "viaIR": false
+  }
+}
